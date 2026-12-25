@@ -1,2 +1,2 @@
 # my-project
-author - akash
+author - akash (sharma)
